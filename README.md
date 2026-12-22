@@ -32,7 +32,7 @@ I enjoy developing robotic systems that bring **perception, planning, and contro
 
 ## 🏎️ Experience
 
-### Chief Autonomous | Formula Student Team Delft
+### Chief Autonomous Software| Formula Student Team Delft
 *2026 – Present*
 
 Leading the development and integration of the autonomous software stack for a driverless race car, spanning **perception, state estimation, motion planning, vehicle control and simulation**.
