@@ -44,52 +44,26 @@ Worked on **data-driven predictive control** for a ball-balancing Stewart platfo
 
 ## 🤖 Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/francescomarani/albert-mobile-manipulator"><img src="media/albert.gif" width="100%" alt="The robot drives through a bar with a bottle and reaches a table"></a><br>
-      <b><a href="https://github.com/francescomarani/albert-mobile-manipulator">Mobile manipulator in a bar</a></b><br>
-      Carries a bottle across a bar, from one table to another. I formulated the MPC and wrote the RRT and RRT* planners. With RRT* it made 42 deliveries out of 42.<br>
-      <i>Python · MPC · RRT* · PyBullet</i>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/francescomarani/vehicle-yaw-stability-mpc"><img src="media/car.gif" width="100%" alt="The same swerve twice: the car without control spins, the car with MPC recovers"></a><br>
-      <b><a href="https://github.com/francescomarani/vehicle-yaw-stability-mpc">Car stability control</a></b><br>
-      An MPC that keeps a car from spinning in a swerve at 100 km/h, with a smaller error than PD and LQR. I wrote most of the code.<br>
-      <i>MATLAB · Simulink · MPC · ACADO</i>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/francescomarani/rosie-greenhouse-robot"><img src="media/rosie.gif" width="100%" alt="The robot next to a flower box, with the view of its arm camera"></a><br>
-      <b><a href="https://github.com/francescomarani/rosie-greenhouse-robot">Greenhouse inspection robot</a></b><br>
-      Maps a greenhouse and inspects the flower boxes with a camera on its arm. I worked on localisation, with an extended Kalman filter, and on the arm.<br>
-      <i>ROS 2 · Nav2 · MoveIt 2 · YOLO</i>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/francescomarani/mirte-self-driving"><img src="media/mirte.gif" width="100%" alt="The robot drives between orange barrels and stops for a person"></a><br>
-      <b><a href="https://github.com/francescomarani/mirte-self-driving">Self-driving robot</a></b><br>
-      Finds barrels in the point cloud of a depth camera, steers between them and stops for people. Five test drives, no barrel touched.<br>
-      <i>ROS 2 · C++ · PCL · Gazebo</i>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/francescomarani/haptic-teaching"><img src="media/haptic.gif" width="100%" alt="A hand path along a crack, and the path the robot learns from it"></a><br>
-      <b><a href="https://github.com/francescomarani/haptic-teaching">Teaching a robot by hand</a></b><br>
-      Learns a path from hand demonstrations while a haptic device guides the person. With six people, the best guidance cut the workload from 68 to 14 out of 100.<br>
-      <i>Gaussian Processes · Haply · Python</i>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/francescomarani/pedestrian-detection-3d"><img src="media/pedestrians.gif" width="100%" alt="A street in Delft with a box around each pedestrian"></a><br>
-      <b><a href="https://github.com/francescomarani/pedestrian-detection-3d">Pedestrian detection</a></b><br>
-      Finds pedestrians in the camera image and measures where they stand with LiDAR and radar.<br>
-      <i>YOLOv4 · sensor fusion · Python</i>
-    </td>
-  </tr>
-</table>
+- **[Mobile manipulator in a bar](https://github.com/francescomarani/albert-mobile-manipulator)**: Carries a bottle across a bar, from one table to another. I formulated the MPC and wrote the RRT and RRT\* planners. With RRT\* it made 42 deliveries out of 42.  
+  *Python · MPC · RRT\* · PyBullet*
 
-Also: [a simulated robot that learned to collect rubber ducks](https://github.com/francescomarani/duck-imitation-learning) by copying how a person drives. Most of these are team projects, with the names on each page.
+- **[Car stability control](https://github.com/francescomarani/vehicle-yaw-stability-mpc)**: An MPC that keeps a car from spinning in a swerve at 100 km/h, with a smaller error than PD and LQR. I wrote most of the code.  
+  *MATLAB · Simulink · MPC · ACADO*
+
+- **[Greenhouse inspection robot](https://github.com/francescomarani/rosie-greenhouse-robot)**: Maps a greenhouse and inspects the flower boxes with a camera on its arm. I worked on localisation, with an extended Kalman filter, and on the arm.  
+  *ROS 2 · Nav2 · MoveIt 2 · YOLO*
+
+- **[Self-driving robot](https://github.com/francescomarani/mirte-self-driving)**: Finds barrels in the point cloud of a depth camera, steers between them and stops for people. Five test drives, no barrel touched.  
+  *ROS 2 · C++ · PCL · Gazebo*
+
+- **[Teaching a robot by hand](https://github.com/francescomarani/haptic-teaching)**: Learns a path from hand demonstrations while a haptic device guides the person. With six people, the best guidance cut the workload from 68 to 14 out of 100.  
+  *Gaussian Processes · Haply · Python*
+
+- **[Pedestrian detection](https://github.com/francescomarani/pedestrian-detection-3d)**: Finds pedestrians in the camera image and measures where they stand with LiDAR and radar.  
+  *YOLOv4 · sensor fusion · Python*
+
+- **[Duck collecting robot](https://github.com/francescomarani/duck-imitation-learning)**: Learned to collect rubber ducks by copying how a person drives, using only a small camera image. It picks up 94% of the ducks in rooms it was not trained on.  
+  *Python · imitation learning · scikit-learn · MiniWorld*
 
 ## ⚙️ Tech Stack & Tools
 
