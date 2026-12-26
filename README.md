@@ -18,6 +18,7 @@ Chief Autonomous Software @ **Formula Student Team Delft**
 <br>
 
 <a href="https://www.linkedin.com/in/francesco-marani-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/francescomarani/francescomarani/blob/main/CV_Marani_Francesco.pdf"><img src="https://img.shields.io/badge/CV-24292F?style=for-the-badge" alt="CV"></a>
 <a href="mailto:francesco.marani7@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 
 </div>
@@ -28,7 +29,9 @@ Chief Autonomous Software @ **Formula Student Team Delft**
 
 I'm an **MSc Robotics** student at TU Delft, with a background in **Automation and Control** Engineering.
 
-I like working where **perception, planning, and control** meet. I have used **model predictive control** to keep a car stable, to drive a mobile manipulator and to balance a ball on a moving platform.
+I work on the software of autonomous vehicles and robots: **perception, state estimation, planning, control and simulation**. My projects go from model predictive control to robot manipulation and imitation learning.
+
+I also build hardware: a 6-axis robotic arm, an FPV quadcopter and a Tesla coil.
 
 ## 🏎️ Experience
 
@@ -37,15 +40,10 @@ I like working where **perception, planning, and control** meet. I have used **m
 
 I lead 8 engineers who develop the driverless system of a Formula Student race car: **perception, state estimation, planning, control and simulation**.
 
-- Define the system architecture and coordinate the integration of sensors and software with the other departments
-- Review, test and debug ROS 2 software in C++ and Python, in simulation and on recorded LiDAR data, before it runs on the car
-- Set up the automatic checks that build, test and run every code change in our simulator, and introduced mandatory code review
-- Responsible for safety during driverless tests and electrical work on the car
-
 ### Research | Politecnico di Milano
 *2024 – 2025*
 
-Research project on **data-driven predictive control** of a ball-balancing Stewart platform, in simulation. The controller predicts the motion of the ball from recorded data, without identifying a model first.
+Research project on **data-driven predictive control** of a ball-balancing Stewart platform, in simulation.
 
 ## 🤖 Projects
 
@@ -81,7 +79,5 @@ Research project on **data-driven predictive control** of a ball-balancing Stewa
 **Perception & SLAM:** *PCL* · *Open3D* · *OpenCV* · *YOLO* · *g2o*
 
 **Machine Learning:** *PyTorch* · *TensorFlow/Keras* · *scikit-learn* · *JAX*
-
-**Electronics & Automation:** *CAN bus* · *PLC* · *Arduino* · *LabVIEW* · *LTspice*
 
 **Development & Tools:** *Git* · *Linux* · *Docker* · *GitHub Actions*
