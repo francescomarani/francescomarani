@@ -18,10 +18,10 @@ I work on the software of autonomous vehicles and robots: perception, state esti
 
 ## Experience
 
-**Chief Autonomous Software**, Formula Student Team Delft, 2026 – present  
+**Chief Autonomous Software**, *Formula Student Team Delft, 2026 – present*  
 I lead 8 engineers who develop the driverless system of a Formula Student race car.
 
-**Research project**, Politecnico di Milano, 2024 – 2025  
+**Research project**, *Politecnico di Milano, 2024 – 2025*  
 Data-driven predictive control of a ball-balancing Stewart platform, in simulation.
 
 ## Projects
