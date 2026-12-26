@@ -1,51 +1,25 @@
-<div align="center">
+<h1>
+  Francesco Marani
+  <img align="right" src="https://github.com/user-attachments/assets/9b132ee6-00ac-48c3-b015-bb2f430b7980" height="40" hspace="4" alt="Formula Student Team Delft">
+  <img align="right" src="https://github.com/user-attachments/assets/4ea709bc-6594-4c5a-907b-bf7c4cfc634d" height="40" hspace="4" alt="Politecnico di Milano">
+  <img align="right" src="https://github.com/user-attachments/assets/220b0e06-b50c-4c44-a409-171289620bfb" height="40" hspace="4" alt="TU Delft">
+</h1>
 
-# Hi, I'm Francesco Marani!
+I'm an MSc Robotics student at **TU Delft**, with a BSc in Automation and Control Engineering from **Politecnico di Milano**. I lead the autonomous software of the race car at **Formula Student Team Delft**.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=4000&pause=1500&center=true&vCenter=true&width=850&height=50&lines=Robotics+%C2%B7+Autonomous+Driving+%C2%B7+Systems+%26+Control)](https://git.io/typing-svg)
-<br>
+I work on the software of autonomous vehicles and robots: perception, state estimation, planning, control and simulation. My projects go from model predictive control to robot manipulation and imitation learning. I also build hardware: a 6-axis robotic arm, an FPV quadcopter and a Tesla coil.
 
-MSc Robotics @ **TU Delft**  
-BSc Automation Engineering @ **Politecnico di Milano**  
-Chief Autonomous Software @ **Formula Student Team Delft**
+[CV](https://github.com/francescomarani/francescomarani/blob/main/CV_Marani_Francesco.pdf) · [LinkedIn](https://www.linkedin.com/in/francesco-marani-/) · [Email](mailto:francesco.marani7@gmail.com)
 
-<br>
+## Experience
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/220b0e06-b50c-4c44-a409-171289620bfb" width="70" height="70" alt="TU Delft">&nbsp;&nbsp;<img src="https://github.com/user-attachments/assets/4ea709bc-6594-4c5a-907b-bf7c4cfc634d" width="70" height="70" alt="Politecnico di Milano">&nbsp;&nbsp;<img src="https://github.com/user-attachments/assets/9b132ee6-00ac-48c3-b015-bb2f430b7980" width="70" height="70" alt="Formula Student Team Delft">
-</p>
+**Chief Autonomous Software**, Formula Student Team Delft, 2026 – present  
+I lead 8 engineers who develop the driverless system of a Formula Student race car.
 
-<br>
+**Research project**, Politecnico di Milano, 2024 – 2025  
+Data-driven predictive control of a ball-balancing Stewart platform, in simulation.
 
-<a href="https://www.linkedin.com/in/francesco-marani-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/francescomarani/francescomarani/blob/main/CV_Marani_Francesco.pdf"><img src="https://img.shields.io/badge/CV-24292F?style=for-the-badge" alt="CV"></a>
-<a href="mailto:francesco.marani7@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm an **MSc Robotics** student at TU Delft, with a background in **Automation and Control** Engineering.
-
-I work on the software of autonomous vehicles and robots: **perception, state estimation, planning, control and simulation**. My projects go from model predictive control to robot manipulation and imitation learning.
-
-I also build hardware: a 6-axis robotic arm, an FPV quadcopter and a Tesla coil.
-
-## 🏎️ Experience
-
-### Chief Autonomous Software | Formula Student Team Delft
-*2026 – Present*
-
-I lead 8 engineers who develop the driverless system of a Formula Student race car: **perception, state estimation, planning, control and simulation**.
-
-### Research | Politecnico di Milano
-*2024 – 2025*
-
-Research project on **data-driven predictive control** of a ball-balancing Stewart platform, in simulation.
-
-## 🤖 Projects
+## Projects
 
 - **[Mobile manipulator in a bar](https://github.com/francescomarani/albert-mobile-manipulator)**: Carries a bottle across a bar, from one table to another. I formulated the MPC and wrote the RRT and RRT\* planners. With RRT\* it made 42 deliveries out of 42.  
   *Python · MPC · RRT\* · PyBullet*
@@ -68,16 +42,13 @@ Research project on **data-driven predictive control** of a ball-balancing Stewa
 - **[Duck collecting robot](https://github.com/francescomarani/duck-imitation-learning)**: Learned to collect rubber ducks by copying how a person drives, using only a small camera image. It picks up 94% of the ducks in rooms it was not trained on.  
   *Python · imitation learning · scikit-learn · MiniWorld*
 
-## ⚙️ Tech Stack & Tools
+## Tools
 
-**Languages:** *Python* · *C++* · *C* · *MATLAB* · *Java*
-
-**Robotics & Simulation:** *ROS 2* · *Nav2* · *MoveIt 2* · *Gazebo* · *RViz* · *Foxglove* · *PyBullet* · *MuJoCo* · *Pinocchio*
-
-**Control & Optimization:** *Simulink* · *CasADi* · *acados* · *ACADO*
-
-**Perception & SLAM:** *PCL* · *Open3D* · *OpenCV* · *YOLO* · *g2o*
-
-**Machine Learning:** *PyTorch* · *TensorFlow/Keras* · *scikit-learn* · *JAX*
-
-**Development & Tools:** *Git* · *Linux* · *Docker* · *GitHub Actions*
+<table>
+  <tr><td><b>Languages</b></td><td>Python · C++ · C · MATLAB · Java</td></tr>
+  <tr><td><b>Robotics &amp; Simulation</b></td><td>ROS 2 · Nav2 · MoveIt 2 · Gazebo · RViz · Foxglove · PyBullet · MuJoCo · Pinocchio</td></tr>
+  <tr><td><b>Control &amp; Optimization</b></td><td>Simulink · CasADi · acados · ACADO</td></tr>
+  <tr><td><b>Perception &amp; SLAM</b></td><td>PCL · Open3D · OpenCV · YOLO · g2o</td></tr>
+  <tr><td><b>Machine Learning</b></td><td>PyTorch · TensorFlow/Keras · scikit-learn · JAX</td></tr>
+  <tr><td><b>Development &amp; Tools</b></td><td>Git · Linux · Docker · GitHub Actions</td></tr>
+</table>
