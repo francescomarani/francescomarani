@@ -1,15 +1,20 @@
-<h1>
-  Francesco Marani
-  <img align="right" src="https://github.com/user-attachments/assets/9b132ee6-00ac-48c3-b015-bb2f430b7980" height="40" hspace="4" alt="Formula Student Team Delft">
-  <img align="right" src="https://github.com/user-attachments/assets/4ea709bc-6594-4c5a-907b-bf7c4cfc634d" height="40" hspace="4" alt="Politecnico di Milano">
-  <img align="right" src="https://github.com/user-attachments/assets/220b0e06-b50c-4c44-a409-171289620bfb" height="40" hspace="4" alt="TU Delft">
-</h1>
+<h1 align="center">Francesco Marani</h1>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/220b0e06-b50c-4c44-a409-171289620bfb" height="60" alt="TU Delft">&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/4ea709bc-6594-4c5a-907b-bf7c4cfc634d" height="60" alt="Politecnico di Milano">&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/9b132ee6-00ac-48c3-b015-bb2f430b7980" height="60" alt="Formula Student Team Delft">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/francesco-marani-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEgOGg1djE1SDF6TTMuNSAxYTIuNyAyLjcgMCAxIDEgMCA1LjQgMi43IDIuNyAwIDAgMSAwLTUuNHpNOSA4aDQuN3YyYy44LTEuNCAyLjQtMi40IDQuNi0yLjQgNC41IDAgNS4yIDMgNS4yIDYuOFYyM2gtNXYtNy42YzAtMS44IDAtMy44LTIuNC0zLjhTMTQgMTMuNCAxNCAxNS4zVjIzSDl6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
+  <a href="https://github.com/francescomarani/francescomarani/blob/main/CV_Marani_Francesco.pdf"><img src="https://img.shields.io/badge/CV-24292F?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTUgMWg5djdoN3YxNUg1ek0xNiAxbDUgNWgtNXoiLz48L3N2Zz4%3D" alt="CV"></a>
+  <a href="mailto:francesco.marani7@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+</p>
 
 I'm an MSc Robotics student at **TU Delft**, with a BSc in Automation and Control Engineering from **Politecnico di Milano**. I lead the autonomous software of the race car at **Formula Student Team Delft**.
 
 I work on the software of autonomous vehicles and robots: perception, state estimation, planning, control and simulation. My projects go from model predictive control to robot manipulation and imitation learning. I also build hardware: a 6-axis robotic arm, an FPV quadcopter and a Tesla coil.
-
-[CV](https://github.com/francescomarani/francescomarani/blob/main/CV_Marani_Francesco.pdf) · [LinkedIn](https://www.linkedin.com/in/francesco-marani-/) · [Email](mailto:francesco.marani7@gmail.com)
 
 ## Experience
 
