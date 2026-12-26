@@ -28,19 +28,24 @@ Chief Autonomous Software @ **Formula Student Team Delft**
 
 I'm an **MSc Robotics** student at TU Delft, with a background in **Automation and Control** Engineering.
 
-I enjoy developing robotic systems that bring **perception, planning, and control** together, with a particular interest in autonomous driving, model predictive control, robot manipulation, and learning-based robotics.
+I like working where **perception, planning, and control** meet. I have used **model predictive control** to keep a car stable, to drive a mobile manipulator and to balance a ball on a moving platform.
 
 ## 🏎️ Experience
 
 ### Chief Autonomous Software | Formula Student Team Delft
 *2026 – Present*
 
-Leading the development and integration of the autonomous software stack for a driverless race car, spanning **perception, state estimation, motion planning, vehicle control and simulation**.
+I lead 8 engineers who develop the driverless system of a Formula Student race car: **perception, state estimation, planning, control and simulation**.
+
+- Define the system architecture and coordinate the integration of sensors and software with the other departments
+- Review, test and debug ROS 2 software in C++ and Python, in simulation and on recorded LiDAR data, before it runs on the car
+- Set up the automatic checks that build, test and run every code change in our simulator, and introduced mandatory code review
+- Responsible for safety during driverless tests and electrical work on the car
 
 ### Research | Politecnico di Milano
 *2024 – 2025*
 
-Worked on **data-driven predictive control** for a ball-balancing Stewart platform.
+Research project on **data-driven predictive control** of a ball-balancing Stewart platform, in simulation. The controller predicts the motion of the ball from recorded data, without identifying a model first.
 
 ## 🤖 Projects
 
@@ -69,10 +74,14 @@ Worked on **data-driven predictive control** for a ball-balancing Stewart platfo
 
 **Languages:** *Python* · *C++* · *C* · *MATLAB* · *Java*
 
-**Robotics & Simulation:** *ROS 2* · *MoveIt 2* · *Nav2* · *Gazebo* · *RViz* · *PyBullet* · *PCL*
+**Robotics & Simulation:** *ROS 2* · *Nav2* · *MoveIt 2* · *Gazebo* · *RViz* · *Foxglove* · *PyBullet* · *MuJoCo* · *Pinocchio*
 
-**Control & Optimization:** *Simulink* · *CasADi* · *ACADO*
+**Control & Optimization:** *Simulink* · *CasADi* · *acados* · *ACADO*
 
-**Machine Learning & Computer Vision:** *PyTorch* · *JAX* · *TensorFlow* · *OpenCV* · *scikit-learn*
+**Perception & SLAM:** *PCL* · *Open3D* · *OpenCV* · *YOLO* · *g2o*
 
-**Development & Tools:** *Git* · *Linux* · *Docker* · *GitHub Actions* · *Azure*
+**Machine Learning:** *PyTorch* · *TensorFlow/Keras* · *scikit-learn* · *JAX*
+
+**Electronics & Automation:** *CAN bus* · *PLC* · *Arduino* · *LabVIEW* · *LTspice*
+
+**Development & Tools:** *Git* · *Linux* · *Docker* · *GitHub Actions*
