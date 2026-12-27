@@ -26,25 +26,25 @@ Data-driven predictive control of a ball-balancing Stewart platform, in simulati
 
 ## Projects
 
-- **[Mobile manipulator in a bar](https://github.com/francescomarani/albert-mobile-manipulator)**: Carries a bottle across a bar, from one table to another. I formulated the MPC and wrote the RRT and RRT\* planners. With RRT\* it made 42 deliveries out of 42.  
+- **[MPC Pick-and-Place for a Mobile Manipulator](https://github.com/francescomarani/albert-mobile-manipulator)**: Carries a bottle across a bar, from one table to another. I formulated the MPC and wrote the RRT and RRT\* planners. With RRT\* it made 42 deliveries out of 42.  
   *Python · MPC · RRT\* · PyBullet*
 
-- **[Car stability control](https://github.com/francescomarani/vehicle-yaw-stability-mpc)**: An MPC that keeps a car from spinning in a swerve at 100 km/h, with a smaller error than PD and LQR. I wrote most of the code.  
+- **[MPC for Vehicle Yaw Stability](https://github.com/francescomarani/vehicle-yaw-stability-mpc)**: An MPC that keeps a car from spinning in a swerve at 100 km/h, with a smaller error than PD and LQR. I wrote most of the code.  
   *MATLAB · Simulink · MPC · ACADO*
 
-- **[Greenhouse inspection robot](https://github.com/francescomarani/rosie-greenhouse-robot)**: Maps a greenhouse and inspects the flower boxes with a camera on its arm. I worked on localisation, with an extended Kalman filter, and on the arm.  
+- **[Autonomous Greenhouse Inspection Robot](https://github.com/francescomarani/rosie-greenhouse-robot)**: Maps a greenhouse and inspects the flower boxes with a camera on its arm. I worked on localisation, with an extended Kalman filter, and on the arm.  
   *ROS 2 · Nav2 · MoveIt 2 · YOLO*
 
-- **[Self-driving robot](https://github.com/francescomarani/mirte-self-driving)**: Finds barrels in the point cloud of a depth camera, steers between them and stops for people. Five test drives, no barrel touched.  
+- **[Point-Cloud Obstacle Avoidance for a Mobile Robot](https://github.com/francescomarani/mirte-self-driving)**: Finds barrels in the point cloud of a depth camera, steers between them and stops for people. Five test drives, no barrel touched.  
   *ROS 2 · C++ · PCL · Gazebo*
 
-- **[Teaching a robot by hand](https://github.com/francescomarani/haptic-teaching)**: Learns a path from hand demonstrations while a haptic device guides the person. With six people, the best guidance cut the workload from 68 to 14 out of 100.  
+- **[Haptic Guidance for Robot Learning from Demonstration](https://github.com/francescomarani/haptic-teaching)**: Learns a path from hand demonstrations while a haptic device guides the person. With six people, the best guidance cut the workload from 68 to 14 out of 100.  
   *Gaussian Processes · Haply · Python*
 
-- **[Pedestrian detection](https://github.com/francescomarani/pedestrian-detection-3d)**: Finds pedestrians in the camera image and measures where they stand with LiDAR and radar.  
+- **[3D Pedestrian Detection with Camera, LiDAR and Radar](https://github.com/francescomarani/pedestrian-detection-3d)**: Finds pedestrians in the camera image and measures where they stand with LiDAR and radar.  
   *YOLOv4 · sensor fusion · Python*
 
-- **[Duck collecting robot](https://github.com/francescomarani/duck-imitation-learning)**: Learned to collect rubber ducks by copying how a person drives, using only a small camera image. It picks up 94% of the ducks in rooms it was not trained on.  
+- **[Vision-Based Imitation Learning for Object Collection](https://github.com/francescomarani/duck-imitation-learning)**: Learned to collect rubber ducks by copying how a person drives, using only a small camera image. It picks up 94% of the ducks in rooms it was not trained on.  
   *Python · imitation learning · scikit-learn · MiniWorld*
 
 ## Tools
