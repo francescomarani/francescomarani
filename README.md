@@ -29,10 +29,10 @@ Data-driven predictive control of a ball-balancing Stewart platform, in simulati
 - **[MPC Pick-and-Place for a Mobile Manipulator](https://github.com/francescomarani/albert-mobile-manipulator)**: Carries a bottle across a bar, from one table to another. I formulated the MPC and wrote the RRT and RRT\* planners. With RRT\* it made 42 deliveries out of 42.  
   *Python · MPC · RRT\* · PyBullet*
 
-- **[MPC for Vehicle Yaw Stability](https://github.com/francescomarani/vehicle-yaw-stability-mpc)**: An MPC that keeps a car from spinning in a swerve at 100 km/h, with a smaller error than PD and LQR. I wrote most of the code.  
+- **[MPC for Vehicle Yaw Stability](https://github.com/francescomarani/vehicle-yaw-stability-mpc)**: An MPC that keeps a car from spinning in a swerve at 100 km/h. It cuts the yaw-rate error by 76% compared to no control and beats both PD and LQR. I designed the control approach and formulated the MPC.  
   *MATLAB · Simulink · MPC · ACADO*
 
-- **[Autonomous Greenhouse Inspection Robot](https://github.com/francescomarani/rosie-greenhouse-robot)**: Maps a greenhouse and inspects the flower boxes with a camera on its arm. I worked on localisation, with an extended Kalman filter, and on the arm.  
+- **[Autonomous Greenhouse Inspection Robot](https://github.com/francescomarani/rosie-greenhouse-robot)**: Explores an unknown greenhouse, builds its own map and inspects the flower boxes with a camera on its arm. I developed the localisation, with an extended Kalman filter, and the arm motions.  
   *ROS 2 · Nav2 · MoveIt 2 · YOLO*
 
 - **[Point-Cloud Obstacle Avoidance for a Mobile Robot](https://github.com/francescomarani/mirte-self-driving)**: Finds barrels in the point cloud of a depth camera, steers between them and stops for people. Five test drives, no barrel touched.  
