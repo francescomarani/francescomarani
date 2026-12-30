@@ -50,6 +50,9 @@ Data-driven predictive control of a ball-balancing Stewart platform, in simulati
 - **[System Identification of a DC Motor](https://github.com/francescomarani/dc-motor-identification)**: Predicts the speed of a real motor from its voltage, with a model built from 14 recorded tests. It follows the measured speed with an average fit of 91.5%.  
   *MATLAB · System Identification Toolbox · Python*
 
+- **[Multi-Drone Routing with Mixed-Integer Optimization](https://github.com/francescomarani/multi-drone-routing)**: Plans the routes of four drones that measure every point of a building and come back as early as possible. On a house the plan is proven to be the best possible one, and on a tower with 696 points it is within 7% of it.  
+  *Python · mixed-integer programming · simulated annealing · Python-MIP*
+
 ## Tools
 
 <table>
