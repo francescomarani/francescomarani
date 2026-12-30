@@ -47,6 +47,9 @@ Data-driven predictive control of a ball-balancing Stewart platform, in simulati
 - **[Vision-Based Imitation Learning for Object Collection](https://github.com/francescomarani/duck-imitation-learning)**: Learned to collect rubber ducks by copying how a person drives, using only a small camera image. It picks up 94% of the ducks in rooms it was not trained on.  
   *Python · imitation learning · scikit-learn · MiniWorld*
 
+- **[System Identification of a DC Motor](https://github.com/francescomarani/dc-motor-identification)**: Predicts the speed of a real motor from its voltage, with a model built from 14 recorded tests. It follows the measured speed with an average fit of 91.5%.  
+  *MATLAB · System Identification Toolbox · Python*
+
 ## Tools
 
 <table>
